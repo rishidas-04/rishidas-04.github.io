@@ -7,8 +7,8 @@ classes: compact
 ---
 {% if site.author.googlescholar %}
 <div class="wordwrap">
-  You can also find my articles on my 
-  <a href="{{ site.author.googlescholar }}">Google Scholar</a> profile.
+  You can also find my articles on my
+  <a href="{{ site.author.googlescholar }}">Google Scholar</a> profile.
 </div>
 {% endif %}
 
@@ -19,11 +19,10 @@ classes: compact
     <strong>R. Das, H. Hutridurga, A. K. Pani and R. Ruiz-Baier</strong><br>
     <em>Robust mixed methods for coupled Darcy–Forchheimer–transport problems</em><br>
     Journal of Numerical Mathematics, 2026<br>
-    [<a href="https://doi.org/10.1515/jnma-2026-0088">DOI</a>,
-    <a href="/files/dhpr_jnma26.pdf">PDF</a>]
-    <details style="display:inline;">
-      <summary style="display:inline; cursor:pointer; color:#2a7ae2;">[BibTeX]</summary>
-<pre style="font-size:0.85em; background:#f6f8fa; padding:0.6em; border-radius:4px; overflow-x:auto;">
+    <a href="https://doi.org/10.1515/jnma-2026-0088">DOI</a> &middot;
+    <a href="/files/dhpr_jnma26.pdf">PDF</a> &middot;
+    <a href="#" onclick="toggleBib('bib-jnma26'); return false;">BibTeX</a>
+<pre id="bib-jnma26" class="bibtex" style="display:none;">
 @article{dhpr_jnma26,
   author  = {Das, Rishi and Hutridurga, Harsha and Pani, Amiya K. and
              Ruiz-Baier, Ricardo},
@@ -34,18 +33,16 @@ classes: compact
   doi     = {10.1515/jnma-2026-0088}
 }
 </pre>
-    </details>
   </li>
 
   <li>
     <strong>R. Das, H. Hutridurga, A. K. Pani and R. Ruiz-Baier</strong><br>
     <em>Robust stability and preconditioning of Darcy–Forchheimer equations</em><br>
     SIAM Journal on Numerical Analysis, 64(4):1621–1644, 2026<br>
-    [<a href="https://doi.org/10.1137/25M1816115">DOI</a>,
-    <a href="/files/dhpr_sinum26.pdf">PDF</a>]
-    <details style="display:inline;">
-      <summary style="display:inline; cursor:pointer; color:#2a7ae2;">[BibTeX]</summary>
-<pre style="font-size:0.85em; background:#f6f8fa; padding:0.6em; border-radius:4px; overflow-x:auto;">
+    <a href="https://doi.org/10.1137/25M1816115">DOI</a> &middot;
+    <a href="/files/dhpr_sinum26.pdf">PDF</a> &middot;
+    <a href="#" onclick="toggleBib('bib-sinum26'); return false;">BibTeX</a>
+<pre id="bib-sinum26" class="bibtex" style="display:none;">
 @article{dhpr_sinum26,
   author  = {Das, Rishi and Hutridurga, Harsha and Pani, Amiya K. and
              Ruiz-Baier, Ricardo},
@@ -59,22 +56,26 @@ classes: compact
   doi     = {10.1137/25M1816115}
 }
 </pre>
-    </details>
   </li>
 </ol>
 
+{% comment %}
+Uncomment when the first preprint is on arXiv:
 <h2>Submitted Preprints</h2>
+<ol reversed>
+  <li> ... </li>
+</ol>
+{% endcomment %}
 
 <h2>Technical Reports</h2>
 <ol reversed>
   <li>
     <strong>R. Das, H. Hutridurga, A. K. Pani and R. Ruiz-Baier</strong><br>
     <em>Parameter-robust error estimates for the Darcy equations</em><br>
-    [<a href="/files/DHPR_Robust_error_estimates_Darcy_equations.pdf">PDF</a>]
-    <details style="display:inline;">
-      <summary style="display:inline; cursor:pointer; color:#2a7ae2;">[BibTeX]</summary>
-<pre style="font-size:0.85em; background:#f6f8fa; padding:0.6em; border-radius:4px; overflow-x:auto;">
-@techreport{das_parameter_robust_darcy,
+    <a href="/files/DHPR_Robust_error_estimates_Darcy_equations.pdf">PDF</a> &middot;
+    <a href="#" onclick="toggleBib('bib-darcy'); return false;">BibTeX</a>
+<pre id="bib-darcy" class="bibtex" style="display:none;">
+@techreport{dhpr_TR26,
   author      = {Das, Rishi and Hutridurga, Harsha and Pani, Amiya K. and
                  Ruiz-Baier, Ricardo},
   title       = {Parameter-robust error estimates for the {D}arcy equations},
@@ -83,6 +84,16 @@ classes: compact
   year        = {2026}
 }
 </pre>
-    </details>
   </li>
 </ol>
+
+<style>
+  pre.bibtex { font-size: 0.8em; padding: 0.6em; border-radius: 4px;
+               overflow-x: auto; margin: 0.4em 0 0.8em; }
+</style>
+<script>
+  function toggleBib(id) {
+    var el = document.getElementById(id);
+    el.style.display = (el.style.display === "none") ? "block" : "none";
+  }
+</script>
