@@ -6,7 +6,7 @@ redirect_from:
   - /about/
   - /about.html
 ---
-<em>Greetings, and thank you for visiting.</em>
+<!-- <em>Greetings, and thank you for visiting.</em> -->
 
 ## About
 
